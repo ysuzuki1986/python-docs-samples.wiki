@@ -1,4 +1,4 @@
-### setup
+### setup and start application.
 * if you have already started nginx on your GCP ComputeEngine instance, stop the nginx process.
 ```
 sudo service nginx stop
